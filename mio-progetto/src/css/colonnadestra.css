@@ -1,0 +1,71 @@
+.destra {
+    width: 320px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    padding: 40px 24px;
+    background: linear-gradient(160deg, #f3d1ae 45%, #fff 100%);
+    font-family: "Poppins", sans-serif;
+    color: #12263a;
+}
+
+.destra h1,
+.destra h2,
+.destra h3,
+.destra p {
+    margin: 0;
+}
+
+.destra h1,
+.destra h2,
+.destra h4 {
+    font-weight: 400;
+}
+
+.destra h2 {
+    color: #7a7f87;
+}
+
+.destra-testata {
+    display: flex;
+    justify-content: space-between;
+}
+
+.destra-meteo {
+    position: relative;
+    padding: 60px 0 20px;
+    border-bottom: 1px solid #00000030;
+}
+
+.destra-meteo h3 {
+    font-size: 30px;
+}
+
+.icona-grande {
+    position: absolute;
+    right: -10px;
+    top: 0;
+    font-size: 200px;
+    opacity: 0.25;
+}
+
+.destra h4 {
+    font-size: 20px;
+}
+
+.evento {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px;
+    margin-bottom: 14px;
+    border-radius: 14px;
+    background: #00000025;
+}
+
+.evento p {
+    text-align: center;
+}
+
+.evento strong {
+    font-size: 22px;
+}

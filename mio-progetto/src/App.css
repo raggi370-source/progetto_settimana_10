@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.principale {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .app .destra {
+    width: 100%;
+  }
+}

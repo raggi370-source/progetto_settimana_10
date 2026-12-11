@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+    padding: 20px;
+    font-family: "Poppins", sans-serif;
+    color: #12263a;
+}
+
+.banner-data h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.banner-data p {
+    margin: 0;
+    font-size: 14px;
+    color: #7a7f87;
+}
+
+.searc {
+    width: 260px;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 30px;
+    background-color: #fbeee0;
+    font-family: inherit;
+}
+
+.banner {
+    flex-wrap: wrap;
+}
+
+.banner-citta {
+    display: flex;
+    gap: 8px;
+}
+
+.banner-citta button {
+    border: none;
+    background: none;
+    padding: 8px 14px;
+    border-radius: 12px;
+    font-family: inherit;
+    color: #7a7f87;
+    cursor: pointer;
+}
+
+.banner-citta button.attiva {
+    background: #f3d1ae;
+    color: #12263a;
+    font-weight: 600;
+}
