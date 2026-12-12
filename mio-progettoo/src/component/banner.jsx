@@ -4,7 +4,7 @@ import { FiSearch } from "react-icons/fi"
 
 const CITTA = ["Genova", "Milano", "Roma", "Napoli"]
 
-const Banner = ({ citta, onCerca }) => {
+const Banner = ({ citta, onCerca, tema, onCambiaTema }) => {
     const [testo, setTesto] = useState("")
 
     const oggi = new Date()
@@ -38,16 +38,22 @@ const Banner = ({ citta, onCerca }) => {
             </div>
             {/* bottoni statici roma eccetera */}
 
- 
+            <buttom 
+            type="button"
+            className="button_tema"
+            onClick={onCambiaTema}
+            >
+                {tema==="scuro"?"tema chiaro":"tema scuro"}
+            </buttom>
             <form className="barra-ricerca" onSubmit={invia}>
-  <FiSearch size={26} />
-  <input
-    className="searc"
-    placeholder="cerca qui..."
-    value={testo}
-    onChange={(e) => setTesto(e.target.value)}
-  />
-</form>
+                <FiSearch size={26} />
+                <input
+                    className="searc"
+                    placeholder="cerca qui..."
+                    value={testo}
+                    onChange={(e) => setTesto(e.target.value)}
+                />
+            </form>
 
 
 

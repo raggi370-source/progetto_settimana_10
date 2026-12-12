@@ -1,0 +1,74 @@
+/* Pulsante tema normale*/
+.button_tema{
+    padding: 9px 14px;
+    border: 1px solid #dfe6ef;
+    border-radius: 12px;
+    background: #fff;
+    color: #17243b;
+    font-weight: 600;
+    cursor: pointer;
+}
+/*con la quadra viene richiamata la funzione setema*/
+/* Tema scuro */
+[data-tema="scuro"] body {
+    background: #111827;
+    color: #e7edf7;
+}
+
+
+[data-tema="scuro"] .button_tema{
+    background: #111827;
+    color: #e7edf7;
+    border:#fff
+}
+[data-tema="scuro"] .banner,
+[data-tema="scuro"] .card-meteo,
+[data-tema="scuro"] .grafico {
+    border-color: #303b4e;
+    background: #1d2738;
+    color: #e7edf7;
+}
+
+[data-tema="scuro"] .banner-data h2,
+[data-tema="scuro"] .card-meteo h3,
+[data-tema="scuro"] .grafico p {
+    color: #e7edf7;
+}
+
+[data-tema="scuro"] .banner-data p,
+[data-tema="scuro"] .card-meteo p,
+[data-tema="scuro"] .card-meteo span {
+    color: #aab6c8;
+}
+
+[data-tema="scuro"] .barra-ricerca,
+[data-tema="scuro"] .searc {
+    border-color: #39465b;
+    background: #151e2d;
+    color: #e7edf7;
+}
+
+[data-tema="scuro"] .banner-citta {
+    background: #151e2d;
+}
+
+[data-tema="scuro"] .banner-citta button {
+    color: #bac5d5;
+}
+
+[data-tema="scuro"] .banner-citta button.attiva {
+    background: #303c50;
+    color: #fff;
+    box-shadow: none;
+}
+
+[data-tema="scuro"] .pulsante-tema {
+    border-color: #46536a;
+    background: #29364a;
+    color: #f3f6fb;
+}
+
+[data-tema="scuro"] .destra {
+    border-color: #35445c;
+    background: linear-gradient(155deg, #172033, #202f45 65%, #234454);
+}

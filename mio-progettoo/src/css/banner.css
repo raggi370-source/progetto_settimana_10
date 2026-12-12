@@ -1,0 +1,127 @@
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px 24px;
+    margin-bottom: 24px;
+    padding: 22px 26px;
+    border: 1px solid rgba(232, 237, 244, .9);
+    border-radius: 22px;
+    background: rgba(255, 255, 255, .88);
+    box-shadow: 0 10px 28px rgba(27, 45, 77, .045);
+    color: #17243b;
+    font-family: "DM Sans", sans-serif;
+}
+
+.banner-data h2 {
+    margin: 0 0 4px;
+    color: #17243b;
+    font-family: "Manrope", sans-serif;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -.04em;
+    text-transform: capitalize;
+}
+
+.banner-data p {
+    margin: 0;
+    color: #8490a2;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.barra-ricerca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 240px;
+    padding: 0 15px;
+    border: 1px solid #e8edf4;
+    border-radius: 13px;
+    background: #f8fafc;
+    color: #8490a2;
+    transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.barra-ricerca:focus-within {
+    border-color: #72d5dc;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(68, 199, 210, .12);
+}
+
+.barra-ricerca svg {
+    flex: 0 0 auto;
+    width: 19px;
+    height: 19px;
+}
+
+.searc {
+    width: 220px;
+    min-width: 0;
+    padding: 13px 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #17243b;
+    font-size: 14px;
+}
+
+.searc::placeholder {
+    color: #a4adba;
+}
+
+.banner-citta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 4px;
+    border-radius: 13px;
+    background: #f4f7fa;
+}
+
+.banner-citta button {
+    border: 0;
+    border-radius: 10px;
+    padding: 9px 13px;
+    background: transparent;
+    color: #778499;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color .18s ease, background .18s ease, box-shadow .18s ease;
+}
+
+.banner-citta button:hover {
+    color: #17243b;
+    background: #fff;
+}
+
+.banner-citta button.attiva {
+    background: #fff;
+    color: #17243b;
+    box-shadow: 0 3px 10px rgba(27, 45, 77, .08);
+}
+
+@media (max-width: 650px) {
+    .banner {
+        align-items: stretch;
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .barra-ricerca {
+        order: 3;
+        width: 100%;
+    }
+
+    .searc {
+        width: 100%;
+    }
+
+    .banner-citta {
+        order: 4;
+        width: 100%;
+    }
+}

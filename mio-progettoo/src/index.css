@@ -1,0 +1,39 @@
+:root {
+    font-family: "DM Sans", sans-serif;
+    color: #17243b;
+    background: #f3f6fb;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-width: 320px;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(ellipse at 75% 0%, #e8f7fa 0, transparent 34%), #f3f6fb;
+    color: #17243b;
+    font-family: "DM Sans", sans-serif;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid rgba(68, 199, 210, .4);
+    outline-offset: 3px;
+}

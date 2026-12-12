@@ -1,0 +1,125 @@
+.centrale {
+    padding: 0 4px 24px;
+    color: #17243b;
+    font-family: "DM Sans", sans-serif;
+}
+
+.card-meteo,
+.grafico {
+    border: 1px solid #e8edf4;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(27, 45, 77, .055);
+}
+
+.card-meteo {
+    display: flex;
+    min-height: 132px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 22px;
+    color: #17243b;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card-meteo:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 17px 36px rgba(27, 45, 77, .09);
+}
+
+.card-meteo>svg {
+    flex: 0 0 auto;
+    width: 54px;
+    height: 54px;
+    padding: 10px;
+    border-radius: 16px;
+    background: #e9f9fa;
+    color: #28aebc;
+}
+
+.card-meteo>div {
+    flex: 1;
+    min-width: 0;
+}
+
+.card-meteo p {
+    margin: 0 0 7px;
+    color: #8490a2;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.card-meteo h3 {
+    margin: 0;
+    color: #17243b;
+    font-family: "Manrope", sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -.04em;
+}
+
+.card-meteo span {
+    flex: 0 0 auto;
+    color: #8490a2;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.card-meteo span b {
+    margin-left: 3px;
+}
+
+.grafico {
+    margin-top: 20px;
+    padding: 22px 24px 18px;
+    overflow: hidden;
+}
+
+.grafico>p {
+    margin: 0 0 16px;
+    color: #17243b;
+    font-family: "Manrope", sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.grafico .recharts-cartesian-grid line {
+    stroke: #edf1f6;
+}
+
+.grafico .recharts-text {
+    fill: #8793a6;
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+}
+
+.grafico .recharts-tooltip-wrapper {
+    border-radius: 12px;
+}
+
+@media (max-width: 540px) {
+    .card-meteo {
+        min-height: 112px;
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .card-meteo>svg {
+        width: 46px;
+        height: 46px;
+    }
+
+    .card-meteo h3 {
+        font-size: 22px;
+    }
+
+    .card-meteo span {
+        font-size: 11px;
+    }
+
+    .grafico {
+        padding: 18px 14px 14px;
+    }
+}

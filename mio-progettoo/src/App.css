@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #17243b;
+  background: #f3f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --ink: #17243b;
+  --muted: #78859a;
+  --accent: #44c7d2;
+  --surface: #ffffff;
+  --line: #e8edf4;
+  --shadow: 0 16px 40px rgba(27, 45, 77, 0.07);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: #f3f6fb;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(ellipse at 75% 0%, #e8f7fa 0, transparent 34%), #f3f6fb;
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid rgba(68, 199, 210, .4);
+  outline-offset: 3px;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 28px;
+  gap: 24px;
+}
+
+.principale {
+  flex: 1;
+  min-width: 0;
+  padding: 0 4px 28px;
+}
+
+@media (max-width: 900px) {
+  .app {
+    flex-direction: column;
+    padding: 18px;
+    gap: 18px;
+  }
+
+  .app .destra {
+    width: 100%;
+  }
+
+  .principale {
+    padding: 0 0 8px;
+  }
+}
+
+@media (max-width: 540px) {
+  .app {
+    padding: 12px;
+    gap: 14px;
+  }
+}
